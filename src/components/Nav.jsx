@@ -20,9 +20,13 @@ export default function Nav({ onHoverStart, onHoverEnd }) {
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
-      <a href="#resume" className="nav-cta" onMouseEnter={onHoverStart} onMouseLeave={onHoverEnd}>
-        Resume ↓
-      </a>
+   <a
+  href="/ResumeVikasDayma.pdf"
+  download
+  className="nav-cta"
+>
+  Download Resume ↓
+</a>
     </nav>
   );
 }

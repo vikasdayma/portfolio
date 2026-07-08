@@ -2,28 +2,47 @@ import Reveal from "./Reveal.jsx";
 
 const PROJECTS = [
   {
-    year: "2025 — Ongoing",
-    cat: "Product / SaaS",
-    title: "Project Management Platform",
-    desc: "A ClickUp-style workspace tool built end-to-end — Workspace → Space → List → Task hierarchy, atomic Postgres RPCs for data integrity, custom status systems per workspace, and a fully optimistic, cache-synced UI.",
-    tags: ["React", "TypeScript", "Supabase", "TanStack Query", "PostgreSQL"],
+    year: "2026",
+    cat: "AI SaaS",
+    title: "Momentum",
+    link: "https://momentum-tawny-zeta.vercel.app/",
+    desc: "An AI-powered productivity and team collaboration platform featuring collaborative workspaces, hierarchical task management, role-based access, AI assistance, and real-time synchronization. Built with a scalable architecture using Next.js, Supabase, PostgreSQL, and React Query.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "React Query",
+    ],
   },
   {
-    year: "2024",
-    cat: "Interactive / WebGL",
-    title: "3D Product Visualizer",
-    desc: "An interactive Three.js / React Three Fiber experience built for a client-facing landing page — real-time lighting, scroll-driven camera movement, and mobile-optimized fallbacks.",
-    tags: ["React Three Fiber", "GSAP", "WebGL"],
+    year: "2026",
+    cat: "AgriTech SaaS",
+    title: "FarmSync",
+    link: "https://farm-sync-two.vercel.app/",
+    desc: "A full-stack agriculture platform connecting farmers, agronomists, and administrators through role-based dashboards, farm management, analytics, a multi-vendor marketplace, and interactive 3D profile experiences.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "React Query",
+      "Tailwind CSS",
+      "Three.js",
+    ],
   },
   {
-    year: "2024",
-    cat: "E-commerce",
-    title: "Shopify Storefront Builds",
-    desc: "Custom storefront development and theme customization for cross-border e-commerce clients — performance-tuned, conversion-focused, fully responsive.",
-    tags: ["Shopify", "Liquid", "JavaScript"],
+    year: "2026",
+    cat: "Portfolio",
+    title: "Developer Portfolio",
+    link: "https://portfolio-vikas-olive.vercel.app/",
+    desc: "A modern developer portfolio focused on storytelling, immersive animations, smooth interactions, and responsive design. Built to showcase projects through refined UI, motion design, and high-performance frontend engineering.",
+    tags: [
+      "React",
+      "GSAP",
+      "Framer Motion",
+      "Three.js",
+    ],
   },
 ];
-
 export default function Work({ onHoverStart, onHoverEnd }) {
   return (
     <section className="section" id="work">
@@ -51,12 +70,26 @@ export default function Work({ onHoverStart, onHoverEnd }) {
                   ))}
                 </div>
               </div>
-              <a href="#" className="work-link" onMouseEnter={onHoverStart} onMouseLeave={onHoverEnd}>
-                View case study
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path d="M7 17L17 7M17 7H7M17 7V17" />
-                </svg>
-              </a>
+          <a
+  href={item.link}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="work-link"
+  onMouseEnter={onHoverStart}
+  onMouseLeave={onHoverEnd}
+>
+  Live Demo
+  <svg
+    width="14"
+    height="14"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+  >
+    <path d="M7 17L17 7M17 7H7M17 7V17" />
+  </svg>
+</a>
             </Reveal>
           ))}
         </div>

@@ -2,23 +2,32 @@ import { useEffect, useState } from "react";
 
 const LINES = [
   <>
-    <span className="c1">const</span> developer = {"{"}
+    <span className="c1">const</span> me = {"{"}
   </>,
   <>
-    &nbsp;&nbsp;name: <span className="c4">"Vikas"</span>,
+    &nbsp;&nbsp;name: <span className="c4">"Vikas Dayma"</span>,
   </>,
   <>
     &nbsp;&nbsp;role: <span className="c4">"Frontend Engineer"</span>,
   </>,
   <>
-    &nbsp;&nbsp;stack: [<span className="c4">"React"</span>, <span className="c4">"TypeScript"</span>,{" "}
-    <span className="c4">"R3F"</span>],
+    &nbsp;&nbsp;specializesIn: [
+    <span className="c4">"React"</span>,{" "}
+    <span className="c4">"Next.js"</span>,{" "}
+    <span className="c4">"TypeScript"</span>,{" "}
+    <span className="c4">"Three.js"</span>
+    ],
   </>,
   <>
-    &nbsp;&nbsp;focus: <span className="c4">"motion + product engineering"</span>,
+    &nbsp;&nbsp;currentlyBuilding:{" "}
+    <span className="c4">"AI-powered SaaS Platform"</span>,
   </>,
   <>
-    &nbsp;&nbsp;status: <span className="c2">"available for work"</span>
+    &nbsp;&nbsp;focus:{" "}
+    <span className="c4">"Interactive UI & Product Engineering"</span>,
+  </>,
+  <>
+    &nbsp;&nbsp;status: <span className="c2">"Open to Frontend Roles"</span>
   </>,
   <>{"};"}</>,
 ];

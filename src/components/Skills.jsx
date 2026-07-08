@@ -1,12 +1,14 @@
 import SkillRow from "./SkillRow.jsx";
 
 const SKILLS = [
-  { name: "React / TypeScript", pct: 95 },
+  { name: "React", pct: 92 },
+  { name: "Next.js", pct: 90 },
+  { name: "TypeScript", pct: 88 },
+  { name: "JavaScript", pct: 90 },
   { name: "Tailwind CSS", pct: 92 },
-  { name: "GSAP / Motion", pct: 88 },
-  { name: "Three.js / R3F", pct: 80 },
-  { name: "Supabase / Postgres", pct: 78 },
-  { name: "Shopify / WordPress", pct: 85 },
+  { name: "Responsive Design", pct: 90 },
+  { name: "Framer Motion", pct: 86 },
+  { name: "Three.js / React Three Fiber", pct: 82 },
 ];
 
 export default function Skills() {

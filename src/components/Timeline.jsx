@@ -2,22 +2,22 @@ import Reveal from "./Reveal.jsx";
 
 const EXPERIENCE = [
   {
+    date: "Mar 2026 — May 2026",
+    role: "Frontend Developer Intern",
+    sub: "Zolosoft",
+    desc: "Developed responsive React interfaces, collaborated with the development team to build reusable UI components, integrated REST APIs, and improved application performance and user experience.",
+  },
+  {
+    date: "Oct 2025 — Jan 2026",
+    role: "Frontend Developer Intern",
+    sub: "AlertCode",
+    desc: "Built modern frontend features using React and TypeScript, fixed UI issues, optimized responsive layouts, and collaborated with developers to deliver production-ready web applications.",
+  },
+  {
     date: "2025 — Present",
-    role: "Independent / Founder",
-    sub: "Frontend Engineer · Product Builder",
-    desc: "Designing and building a full-stack project management SaaS solo — from database architecture and RLS policies to component systems and motion design.",
-  },
-  {
-    date: "2023 — 2025",
-    role: "Freelance Frontend Developer",
-    sub: "Client Projects · Remote",
-    desc: "Delivered responsive dashboards, landing pages, and Shopify/WordPress storefronts for clients across e-commerce and SaaS, with a focus on performance and interaction design.",
-  },
-  {
-    date: "2022 — 2023",
-    role: "Frontend Developer",
-    sub: "Web Design & Development",
-    desc: "Built and maintained interactive websites and 3D web experiences, working closely with designers to translate static comps into animated, production-ready interfaces.",
+    role: "Personal Projects",
+    sub: "AI SaaS & Frontend Development",
+    desc: "Building AI-powered products including Momentum and FarmSync while exploring modern frontend architecture, animations, Three.js, and scalable React applications.",
   },
 ];
 

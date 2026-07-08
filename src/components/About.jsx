@@ -10,44 +10,59 @@ export default function About({ onHoverStart, onHoverEnd }) {
         <Reveal className="section-tag">
           <span className="bar" /> ABOUT
         </Reveal>
+
         <Reveal as="h2" className="section-title" delay={0.05}>
-          Frontend by trade, builder by habit.
+          Building products with purpose, performance, and precision.
         </Reveal>
 
         <div className="about-grid">
           <Reveal as="div" className="about-text" delay={0.1}>
             <p>
-              I'm a frontend developer based in <strong>Madhya Pradesh, India</strong>, working across client
-              projects and my own product builds. Most of my time goes into <strong>React</strong> and{" "}
-              <strong>TypeScript</strong>, but I care just as much about the layer most developers skip — the
-              motion, the feel, the small interactions that make an interface trustworthy.
+              I'm a frontend engineer based in <strong>Madhya Pradesh, India</strong>,
+              passionate about building modern web applications that combine
+              performance, scalability, and intuitive user experiences. I enjoy
+              transforming complex ideas into clean, interactive products that
+              people genuinely enjoy using.
             </p>
+
             <p>
-              Right now I'm deep in building a full project management SaaS solo — auth, RLS policies, data hooks,
-              UI, all of it — which has sharpened how I think about state, architecture, and shipping things that
-              actually hold up.
+              My primary stack includes <strong>React</strong>,{" "}
+              <strong>Next.js</strong>, <strong>TypeScript</strong>, and{" "}
+              <strong>Tailwind CSS</strong>. I also work with{" "}
+              <strong>Three.js</strong>, <strong>Framer Motion</strong>,{" "}
+              <strong>Supabase</strong>, <strong>Prisma</strong>, and{" "}
+              <strong>PostgreSQL</strong> to build production-ready SaaS
+              applications from frontend to backend.
             </p>
+
             <p>
-              Outside of client work, I run an AI-assisted history production pipeline and spend time exploring 3D
-              web experiences for fun.
+              Recently, I've been focused on building AI-powered platforms like{" "}
+              <strong>Momentum</strong> and <strong>FarmSync</strong>,
+              exploring scalable architecture, real-time collaboration,
+              interactive interfaces, and thoughtful motion that enhances the
+              overall user experience.
             </p>
           </Reveal>
+
           <Reveal as="div" className="about-stats" delay={0.15}>
             <div className="stat-cell">
-              <div className="num">4+</div>
-              <div className="lbl">YEARS BUILDING FOR THE WEB</div>
+              <div className="num">3+</div>
+              <div className="lbl">YEARS OF FRONTEND DEVELOPMENT</div>
             </div>
+
             <div className="stat-cell">
-              <div className="num">15+</div>
-              <div className="lbl">CLIENT PROJECTS SHIPPED</div>
+              <div className="num">10+</div>
+              <div className="lbl">PROJECTS BUILT</div>
             </div>
+
             <div className="stat-cell">
-              <div className="num">3</div>
-              <div className="lbl">CORE STACKS — REACT / 3D / SHOPIFY</div>
+              <div className="num">20+</div>
+              <div className="lbl">TECHNOLOGIES USED</div>
             </div>
+
             <div className="stat-cell">
-              <div className="num">1</div>
-              <div className="lbl">SAAS PRODUCT IN PROGRESS</div>
+              <div className="num">2</div>
+              <div className="lbl">AI SAAS PRODUCTS</div>
             </div>
           </Reveal>
         </div>
@@ -55,15 +70,7 @@ export default function About({ onHoverStart, onHoverEnd }) {
         <Skills />
         <Timeline />
 
-        <Reveal className="resume-box" id="resume">
-          <div>
-            <h3>Want the short version?</h3>
-            <p>Download a one-page PDF resume with my full work history, skills, and links — no scrolling required.</p>
-          </div>
-          <Magnetic className="btn-primary" href="#" onMouseEnter={onHoverStart} onMouseLeave={onHoverEnd}>
-            Download résumé ↓
-          </Magnetic>
-        </Reveal>
+      
       </div>
     </section>
   );
